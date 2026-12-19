@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f4f8f5">
+  <meta name="description" content="Tracker personale per monitorare le abitudini, la durata delle pod e gli obiettivi di riduzione.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Kiwi Tracker">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="theme.css">
+  <title>Kiwi Go Tracker</title>
+</head>
+<body>
+  <main class="phone-shell" id="phoneShell">
+    <header class="topbar" id="topbar" hidden>
+      <div class="brand-lockup">
+        <div class="brand-mark" aria-hidden="true"><img src="icons/logo-mark.png" alt=""></div>
+        <div><div class="brand-name">kiwi<span>tracker</span></div><div class="brand-caption">IL TUO DIARIO PERSONALE</div></div>
+      </div>
+      <div class="topbar-actions">
+        <button class="icon-button install-button" id="installButton" type="button" aria-label="Installa app" hidden><svg class="ui-icon" aria-hidden="true"><use href="icons/sprite.svg#download"></use></svg></button>
+        <button class="icon-button" id="headerSettings" type="button" aria-label="Apri configuratore"><svg class="ui-icon" aria-hidden="true"><use href="icons/sprite.svg#settings"></use></svg></button>
+      </div>
+    </header>
+
+    <section id="appView" class="app-view" aria-live="polite"></section>
+
+    <nav id="bottomNav" class="bottom-nav" aria-label="Navigazione principale" hidden>
+      <button class="nav-item active" data-tab="home" type="button"><span class="nav-icon"><svg class="ui-icon" aria-hidden="true"><use href="icons/sprite.svg#home"></use></svg></span><span>Oggi</span></button>
+      <button class="nav-item" data-tab="calendar" type="button"><span class="nav-icon"><svg class="ui-icon" aria-hidden="true"><use href="icons/sprite.svg#calendar-days"></use></svg></span><span>Analisi</span></button>
+      <button class="nav-item" data-tab="pods" type="button"><span class="nav-icon"><svg class="ui-icon" aria-hidden="true"><use href="icons/sprite.svg#wallet"></use></svg></span><span>Pod & spese</span></button>
+    </nav>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
